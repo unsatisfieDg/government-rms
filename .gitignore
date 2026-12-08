@@ -1,0 +1,6 @@
+uploads/*
+!uploads/.htaccess
+cache/*
+!cache/.htaccess
+.DS_Store
+Thumbs.db

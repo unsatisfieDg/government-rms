@@ -1,0 +1,86 @@
+/**
+ * assets/css/print.css — Official Print-to-PDF Stylesheet
+ * Purpose: Hides navigation, sidebars, and buttons while formatting official agency headers and signature blocks.
+ * Access: Monitoring Reports Page
+ * Security: Self-hosted CSS only
+ */
+
+@media print {
+    body {
+        background: #ffffff;
+        color: #000000;
+        font-size: 11pt;
+    }
+
+    .site-header,
+    .sidebar,
+    .no-print,
+    .toolbar,
+    .pagination-bar,
+    .toast-container,
+    .modal-backdrop,
+    .print-hide {
+        display: none !important;
+    }
+
+    .print-only {
+        display: block !important;
+    }
+
+    .main-content,
+    .app-content {
+        padding: 0 !important;
+        margin: 0 !important;
+        margin-left: 0 !important;
+        max-width: 100%;
+    }
+
+    .card {
+        border: none;
+        padding: 0;
+    }
+
+    .data-table th,
+    .data-table td {
+        border: 1px solid #333333;
+        padding: 6px 8px;
+        font-size: 9.5pt;
+    }
+
+    .print-header {
+        text-align: center;
+        margin-bottom: 16px;
+        border-bottom: 2px solid #000000;
+        padding-bottom: 10px;
+    }
+
+    .print-header h2 {
+        margin: 0;
+        font-size: 14pt;
+    }
+
+    .print-header p {
+        margin: 2px 0;
+        font-size: 10pt;
+    }
+
+    .print-footer {
+        margin-top: 32px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        page-break-inside: avoid;
+    }
+
+    .signature-box {
+        text-align: center;
+        padding-top: 36px;
+    }
+
+    .signature-line {
+        border-top: 1px solid #000000;
+        padding-top: 4px;
+        font-weight: 600;
+        font-size: 10pt;
+    }
+}

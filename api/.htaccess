@@ -1,0 +1,9 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_URI} !export_report\.php$ [NC]
+    RewriteCond %{HTTP:X-Requested-With} !^XMLHttpRequest$ [NC]
+    RewriteCond %{HTTP:Sec-Fetch-Site} !^same-origin$ [NC]
+    RewriteRule .* - [F,L]
+</IfModule>
